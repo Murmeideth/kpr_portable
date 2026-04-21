@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="kpr_portable.NewPage1"
+             Title="Внутренности стола"
+             Shell.NavBarIsVisible="False"
+             >
+    <ScrollView>
+        <VerticalStackLayout BackgroundColor="#04011F">
+            <Label x:Name="nameLabel" FontSize="20" Margin="25, 20, 25, 10" TextColor="WhiteSmoke"/>
+            <Button x:Name="ordersBtn" Margin="25, 30, 25, 10" IsEnabled="False" Text="Активные заказы: 0" FontSize="20" Clicked="ordersBtn_Clicked"/>
+            <Button x:Name="doneBtn" Margin="45, 10, 45, 30" IsEnabled="False" Text="Выполненные заказы: 0" FontSize="20" Clicked="doneBtn_Clicked"/>
+
+            <Border Margin="25, 10, 25, 0" 
+                Stroke="#4A4A6A" 
+                StrokeThickness="1" 
+                BackgroundColor="#2A2A4A"
+                Padding="10, 5">
+                <HorizontalStackLayout>
+                    <Label Text="🔍" TextColor="Gray" VerticalOptions="Center" Margin="0,0,10,0" FontSize="18"/>
+                    <Entry x:Name="searchEntry"
+                            Placeholder="Поиск блюда..."
+                            PlaceholderColor="Gray"
+                            TextColor="White"
+                            BackgroundColor="Transparent"
+                            FontSize="16"
+                            ClearButtonVisibility="WhileEditing"
+                            TextChanged="OnSearchTextChanged"/>
+                </HorizontalStackLayout>
+            </Border>
+            <Border Margin="25, 10, 25, 2.5">
+                <ScrollView Orientation="Horizontal">
+                    <HorizontalStackLayout Padding="10">
+                        <Button x:Name="saladBtn" Text="Салаты" Margin="5, 0, 5, 0" Clicked="saladBtn_Clicked"/>
+                        <Button x:Name="hotsBtn" Text="Горячие закуска" Margin="5, 0, 5, 0" Clicked="hotsBtn_Clicked"/>
+                        <Button x:Name="coldsBtn" Text="Холодные закуски" Margin="5, 0, 5, 0" Clicked="coldsBtn_Clicked"/>
+                        <Button x:Name="hothBtn" Text="Горячие блюда" Margin="5, 0, 5, 0" Clicked="hothBtn_Clicked"/>
+                        <Button x:Name="soupBtn" Text="Похлебать" Margin="5, 0, 5, 0" Clicked="soupBtn_Clicked"/>                        
+                    </HorizontalStackLayout>
+                </ScrollView>
+            </Border>
+            <Border Margin="25, 2.5, 25, 0">
+                <ScrollView Orientation="Horizontal">
+                    <HorizontalStackLayout Padding="10">
+                        <Button x:Name="rumBtn" Text="Ромовое" Margin="5, 0, 5, 0" Clicked="rumBtn_Clicked"/>
+                        <Button x:Name="shitBtn" Text="Убойные штучки" Margin="5, 0, 5, 0" Clicked="shitBtn_Clicked"/>
+                        <Button x:Name="beerBtn" Text="Пиво на кранах" Margin="5, 0, 5, 0" Clicked="beerBtn_Clicked"/>
+                        <Button x:Name="freebeerBtn" Text="Безалкогольные напитки" Margin="5, 0, 5, 0" Clicked="freebeerBtn_Clicked"/>
+                        <Button x:Name="strongBtn" Text="Что-то покрепче" Margin="5, 0, 5, 0" Clicked="strongBtn_Clicked"/>
+                        <Button x:Name="saleBtn"  Text="Акционное" Margin="5, 0, 5, 0" Clicked="saleBtn_Clicked"/>
+                        <Button x:Name="custimBtn" Text="Не из меню" Margin="5, 0, 5, 0" Clicked="custimBtn_Clicked"></Button>
+                    </HorizontalStackLayout>
+                </ScrollView>
+            </Border>
+            <Border Margin="25, 10, 25, 25">
+                <VerticalStackLayout x:Name="menuLayout">
+                    <Label Text="Выбери категорию" FontSize="26" TextColor="DimGray" HorizontalOptions="CenterAndExpand" Margin="25"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <HorizontalStackLayout>
+                <Button x:Name="sumBtn" Text="Оформить" FontSize="18" Margin="30, 0, 10, 0" Clicked="sumBtn_Clicked" MinimumWidthRequest="250"/>
+                <Button x:Name="selectedBtn" Text="✔" FontSize="18" Margin="10, 0, 0, 0" Clicked="selectedBtn_Clicked"/>
+            </HorizontalStackLayout>
+            <Button x:Name="clearBtn" VerticalOptions="End" BackgroundColor="#203025" Margin="25" Text="Очистить стол" TextColor="Gainsboro" FontSize="18" Clicked="clearBtn_Clicked"/>
+            <Button x:Name="backBtn" Margin="75, 20, 75, 0" BackgroundColor="DimGray" Text="Назад" TextColor="Gainsboro" FontSize="18" Clicked="backBtn_Clicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
+    
+</ContentPage>

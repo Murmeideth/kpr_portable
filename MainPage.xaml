@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="kpr_portable.MainPage"
+             Shell.NavBarIsVisible="False">
+
+    <ScrollView BackgroundColor="#04011F">
+        <VerticalStackLayout>
+            <Button Margin="25, 30, 25, 10" Text="📋 Активные заказы" FontSize="20" 
+                BackgroundColor="#4A4A6A" Clicked="ActiveOrdersBtn_Clicked"/>
+            
+            <Button Margin="25, 30, 25, 30" Text="Стол №1" FontSize="24" Clicked="Button_Clicked"/>
+            <Button Margin="25, 15, 25, 30" Text="Стол №2" FontSize="24" Clicked="Button_Clicked"/>
+            <Button Margin="25, 15, 25, 30" Text="Стол №3" FontSize="24" Clicked="Button_Clicked"/>
+            <Button Margin="25, 15, 25, 30" Text="Стол №4" FontSize="24" Clicked="Button_Clicked"/>
+            <Button Margin="25, 15, 25, 30" Text="Стол №5" FontSize="24" Clicked="Button_Clicked"/>
+            <Button Margin="25, 15, 25, 30" Text="Стол №6" FontSize="24" Clicked="Button_Clicked"/>
+            <Button Margin="25, 15, 25, 30" Text="Стол №7" FontSize="24" Clicked="Button_Clicked"/>
+            <Button Margin="25, 15, 25, 30" Text="Стол №8" FontSize="24" Clicked="Button_Clicked"/>
+            <Button Margin="25, 15, 25, 30" Text="Стол №9" FontSize="24" Clicked="Button_Clicked"/>
+            <Button Margin="25, 15, 25, 30" Text="Бар" FontSize="24"  Clicked="Button_Clicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
